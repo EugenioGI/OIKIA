@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "63670730711",
+    "project_id": "proyectooikia",
+    "storage_bucket": "proyectooikia.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:63670730711:android:31cb2833b7b1049e795592",
+        "android_client_info": {
+          "package_name": "com.example.proyecto_materia"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXxPXAlHBRGmyoDsb8fjla9zuqof9IVLc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
