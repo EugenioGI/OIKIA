@@ -27,7 +27,7 @@ Wallet by Oikia es una aplicación móvil desarrollada con Flutter (Dart) para l
 1. Clonar el repositorio.
 
 ```bash
-git clone https://github.com/EugenioGI/tu_repositorio.git
+git clone https://github.com/EugenioGI/OIKIA.git
 ```
 
 2. Instalar las dependencias.
