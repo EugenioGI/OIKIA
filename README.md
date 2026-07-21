@@ -68,3 +68,15 @@ lib/
 ## Autor
 
 Eugenio González Vera
+
+<img width="258" height="506" alt="image" src="https://github.com/user-attachments/assets/5703884c-f727-4d1b-a4c4-7764b02efcc5" />
+<img width="278" height="582" alt="image" src="https://github.com/user-attachments/assets/1f55dee0-9229-4e89-8426-50599898ba6f" />
+<img width="277" height="561" alt="image" src="https://github.com/user-attachments/assets/45d82057-58fd-45c5-948e-11174a8e55f7" />
+<img width="283" height="580" alt="image" src="https://github.com/user-attachments/assets/c47ff80a-048b-46fd-8e21-109b28c71dea" />
+<img width="278" height="530" alt="image" src="https://github.com/user-attachments/assets/e2306747-6185-495b-b297-45fd40d51799" />
+
+
+
+
+
+
